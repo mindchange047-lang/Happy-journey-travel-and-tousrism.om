@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a2560">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Happy Journey Desk</title>
+<!-- Happy Journey Desk launcher - by ZaviTech. Shows the app full screen without Google's "created by a Google Apps Script user" banner. -->
+<style>
+html,body{margin:0;height:100%;background:#1a2560;overflow:hidden}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+#msg{position:fixed;inset:0;display:none;align-items:center;justify-content:center;color:#fff;font:15px/1.5 system-ui,sans-serif;text-align:center;padding:24px}
+</style>
+</head>
+<body>
+<div id="msg">Open this file in Notepad and paste your web app link on the line that says APP_URL.</div>
+<script>
+// ===== PASTE YOUR WEB APP LINK BELOW (the one ending in /exec) =====
+var APP_URL = "https://script.google.com/macros/s/AKfycbzlhW8YZxDjARlHVbb50HFpVd5jCnjtfXvZkrg67PB85_Vv1qdNKocZHtbkSlObawQRZw/exec";
+// ====================================================================
+if (!/^https:\/\/script\.google\.com\/.+\/exec/.test(APP_URL)) { document.getElementById("msg").style.display = "flex"; }
+else { var f = document.createElement("iframe"); f.src = APP_URL; f.title = "Happy Journey Desk";
+  f.allow = "clipboard-read; clipboard-write; fullscreen"; document.body.appendChild(f); }
+</script>
+</body>
+</html>
